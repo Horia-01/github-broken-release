@@ -3,6 +3,6 @@
 
 - [ ] Project files are complete.
 - [ ] README instructions are updated.
-- [ ] Submit project files in the drafts/ folder.
+- [ ] Submission folder is correct.
 - [ ] All required files are included.
 - [ ] Changes are reviewed before submission.
