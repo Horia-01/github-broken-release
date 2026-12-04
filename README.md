@@ -1,2 +1,4 @@
-# github-broken-release
-AICT Lab – Git and GitHub The Broken Release
+# Git and GitHub – The Broken Release
+
+## Getting Started
+Place your work in the drafts/ folder.
